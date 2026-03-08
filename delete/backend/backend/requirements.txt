@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sqlalchemy
+aiosqlite
+greenlet
+jinja2
+email-validator
+python-multipart
+itsdangerous
+slowapi
+bcrypt
+python-dotenv
+premailer
+aiosmtplib
+httpx
